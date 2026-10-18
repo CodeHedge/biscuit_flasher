@@ -20,6 +20,8 @@ This is not for the DIY Biscuit. DIY Biscuit flasher here: https://flasher.biscu
    python biscuit_pro_flash.py
    OR
    python biscuit_ultra_flash.py
+   OR
+   python biscuit_crumb_flash.py
    ```
 4. Follow the on-screen prompts
 
@@ -29,6 +31,8 @@ The utility automatically:
 1. Downloads the latest firmware from the cloud
 2. Detects your connected Biscuit device
 3. Flashes both the C5 (scanner) and WROOM (BLE gateway)
+
+The Crumb has a single ESP32-C5 and no WROOM, so `biscuit_crumb_flash.py` only flashes the C5. Crumb uses native USB, so no CH340 driver is needed.
 
 ## Troubleshooting
 
